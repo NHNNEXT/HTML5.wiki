@@ -28,7 +28,7 @@ $("#foo .bar").append(div); // 아이디가 foo인 엘리먼트 밑에 bar라는
 </ul>
 -->
 ```
-이렇게 css selector로 찾은 엘리먼트는 모두 append에 기능을 수행한다. 특징으론 css selector에 적합한 엘리먼트가 없어도 에러가 나타나지 않기 때문에 디버깅할 때 혼란스러울 수 있다.
+이렇게 css selector로 찾은 **모든 엘리먼트**에 append을 수행한다. 특징으론 css selector에 적합한 엘리먼트가 없어도 에러가 나타나지 않기 때문에 디버깅할 때 혼란스러울 수 있다.
 ``` js
 // 위에 예에서 아래처럼 하면 꼭 append가 동작하지 않은 것 처럼 보이는데 사실은 `.bar`을 `.baz`라고 했기 때문이다.
 $("#foo .baz").append(div);
@@ -86,7 +86,7 @@ $("#foo").append(documet.createElement("li"));
 $("#foo").append("<li class='bar'></li>");
 $("#foo").append($(".bar"));
 ```
- - animate와 같이 비동기 동작도 연결해서 쓰면 한 엘리먼트인 경우 순차적으로 실행된다.(callback을 사용하지 않아도 됨)
+ - animate와 같이 비동기 동작도 연결해서 쓰면 **한 엘리먼트인 경우** 순차적으로 실행된다.(callback을 사용하지 않아도 됨)
 ``` js
 $("#foo").slideUp().slideDown().fadeOut().remove();// #foo을 위로 올리고, 아래로 내리고, 천천히 숨기고 삭제한다.
 ```
