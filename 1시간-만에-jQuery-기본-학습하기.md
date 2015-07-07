@@ -8,11 +8,11 @@
 ### jQuery는 css selector을 기준으로 동작한다.
 ![문법](https://github.com/NHNNEXT/2015-02-HTML5/blob/master/resource/1.png)
 ```html
-<ul>
+<ul id="foo">
  <li>1</li>
- <li class="foo">2</li>
+ <li class="bar">2</li>
  <li>3</li>
- <li class="foo">4</li>
+ <li class="bar">4</li>
 </ul>
 
 <script>
@@ -22,9 +22,9 @@ $("#foo .bar").append(div); // 아이디가 foo인 엘리먼트 밑에 bar라는
 // 결과
 <ul id="foo">
  <li>1</li>
- <li class="foo">2<div></li>
+ <li class="bar">2<div></li>
  <li>3</li>
- <li class="foo">4<div></li>
+ <li class="bar">4<div></li>
 </ul>
 -->
 ```
