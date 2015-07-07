@@ -103,3 +103,12 @@ $(".foo:visible"); // foo라는 클래스를 가지면서 보이는 엘리먼트
 $("input:checked"); // input이면서 check된 엘리먼트
 $(":file"); // file 엘리먼트
 ```
+ - 선택된 엘리먼트에 특정 인덱스 엘리먼트를 찾고 싶을 때
+``` js
+// native element
+$("div")[0];
+$("div").get(0);
+
+//jQuery
+$("div").eq(0);
+```
