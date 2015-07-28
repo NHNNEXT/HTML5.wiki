@@ -64,4 +64,4 @@ TODOSync.add("url",{}).then(function(){
 });
 ```
 이렇게 비동기로 동작하는 코드를 좀 더 쉽게 제어하여 코드를 잘 만들 수 있도록 도와준다.
-Promise는 표준 spec으로 이를 가지고 구현한 Service Worker등이 있으며, 이와 다르지만 비슷한 jQuery Deferred Object가 있다(jQuery 3.x부터는 Promise/A+를 기준으로 동작)
+Promise는 표준 spec으로 이를 가지고 구현한 Service Worker, fetch 등이 있으며, 이와 다르지만 비슷한 jQuery Deferred Object가 있다(jQuery 3.x부터는 Promise/A+를 기준으로 동작)
