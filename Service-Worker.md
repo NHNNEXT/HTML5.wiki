@@ -5,7 +5,7 @@
 - 백그라운드 프로세싱 (push notipication)
 
 ## Life Cycle
-
+![life cycle](http://cafe.nhnnext.org/files/attach/images/247260/427/257/312dd18ec8599084d795ff367898c15e.png)
 ## 실습
 1. 전체 사이클
 2. 디버깅
